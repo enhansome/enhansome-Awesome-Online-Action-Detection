@@ -30,7 +30,7 @@
 ### <span id = "oad-2022"> 2022 </span>
 
 * <span id = "2203">\[Colar]</span> [**Colar: Effective and Efficient Online Action Detection by Consulting Exemplars**](https://arxiv.org/abs/2203.01057v2) - Le Yang et al, `CVPR 2022`.[\[code\]](https://github.com/VividLe/Online-Action-Detection) ⭐ 218 | 🐛 4 | 🌐 Python | 📅 2022-03-31
-* <span id = "2206">\[TeSTra]</span> [**Real-time Online Video Detection with Temporal Smoothing Transformers**](https://arxiv.org/abs/2209.09236) - Yue Zhao et al, `ECCV 2022`.[\[code\]](https://github.com/zhaoyue-zephyrus/TeSTra) ⭐ 119 | 🐛 9 | 🌐 Python | 📅 2025-08-23
+* <span id = "2206">\[TeSTra]</span> [**Real-time Online Video Detection with Temporal Smoothing Transformers**](https://arxiv.org/abs/2209.09236) - Yue Zhao et al, `ECCV 2022`.[\[code\]](https://github.com/zhaoyue-zephyrus/TeSTra) ⭐ 118 | 🐛 9 | 🌐 Python | 📅 2025-08-23
 * <span id = "2201">\[Continual Transformers]</span> [**Continual Transformers: Redundancy-Free Attention for Online Inference**](https://arxiv.org/abs/2201.06268) - Lukas Hedegaard et al, `ArXiv 2022`.[\[code\]](https://github.com/lukashedegaard/continual-transformers) ⭐ 28 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2023-10-16
 * <span id = "2209">\[SCOAD]</span> [**SCOAD: Single-frame Click Supervision for Online Action Detection**](https://openaccess.thecvf.com/content/ACCV2022/papers/Ye_SCOAD_Single-frame_Click_Supervision_for_Online_Action_Detection_ACCV_2022_paper.pdf) - Na Ye et al, `ACCV 2022`.[\[code\]](https://github.com/zstarN70/SCOAD) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2024-02-29
 * <span id = "2208">\[TwinLSTM]</span> [**TwinLSTM: Two-channel LSTM Network for Online Action Detection**](https://www.computer.org/csdl/proceedings-article/icpr/2022/09956717/1IHoVAhk2Ag) - Yunfei Han et al, `ICPR 2022`.
@@ -81,4 +81,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
